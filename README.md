@@ -109,8 +109,11 @@ However, **any simple baseline is sufficient** at this stage.
 
 One possible direction to explore:
 - Use DINO ( a SOTA Vision foundation model)
-  - a 4-bit quantized version to 
-  - https://dino-tracker.github.io/
+  - download a 4-bit quantized version on colab GPU
+  - add a CNN adapter head, keep DINO weights frozen, train the CNN for the registration task
+  - optionally, fine-tune the DINO weights using QLoRA
+  - for more info check the papers listed above
+  - this approach is doable on a colab GPU
 
 ---
 
