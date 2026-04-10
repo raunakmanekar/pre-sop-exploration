@@ -23,7 +23,8 @@ The expectation is **not prior expertise**, but the ability to:
 
 In many ways, this is also an evaluation of how well you can **leverage modern AI tools for scientific problem-solving**.
 
-The task is intentionally quite elaborate, and you may not be able to complete it fully. This is completely fine—your progress and approach will be evaluated (especially for the Part3: reasoning and diagnostics), not just completion.
+The task is intentionally quite elaborate, and you may not be able to complete it fully. This is completely fine—your progress and approach will be evaluated (especially for the Part 3 - reasoning and diagnostics), not just completion.
+
 ---
 
 ## 💡 Notes
