@@ -23,6 +23,7 @@ The expectation is **not prior expertise**, but the ability to:
 
 In many ways, this is also an evaluation of how well you can **leverage modern AI tools for scientific problem-solving**.
 
+The task is intentionally quite elaborate, and you may not be able to complete it fully. This is completely fine—your progress and approach will be evaluated (especially for the Part3: reasoning and diagnostics), not just completion.
 ---
 
 ## 💡 Notes
@@ -104,6 +105,11 @@ Long-term direction (for reference):
   - https://dino-tracker.github.io/
 
 However, **any simple baseline is sufficient** at this stage.
+
+One possible direction to explore:
+- Use DINO ( a SOTA Vision foundation model)
+  - a 4-bit quantized version to 
+  - https://dino-tracker.github.io/
 
 ---
 
