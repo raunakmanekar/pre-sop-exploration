@@ -42,7 +42,7 @@ You will work on a **2D–2D registration problem SE(3),** under **out-of-plane 
 - **Task Description:** https://github-pages.ucl.ac.uk/tus-rec-challenge/task.html  
 
 For initial experiments, you may use this **smaller subset** of the dataset:  
-- https://drive.google.com/file/d/1gvAtwQBpc4QwCCO7B2lR9_OOY9JbNsyz/view?usp=drive_link
+- [https://drive.google.com/file/d/1gvAtwQBpc4QwCCO7B2lR9_OOY9JbNsyz/view?usp=drive_link](https://drive.google.com/drive/folders/1GlKcjNG3CaxEbD9sFgqQLLiipRkvnLdZ?usp=drive_link)
 
 ---
 
