@@ -31,6 +31,7 @@ The task is intentionally quite elaborate, and you may not be able to complete i
 
 - This is **only an example problem**.  
 - Selected students may work on this or other ongoing research problems during the SOP.
+- For most students, it takes time to develop data science intuition and research skills. Therefore, in the initial phase, learning these skills through participation in an ongoing project is more important than working on a problem of specific personal interest.
 
 ---
 
