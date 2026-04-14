@@ -29,6 +29,7 @@ The task is intentionally quite elaborate, and you may not be able to complete i
 
 ## 💡 Notes
 
+- This problem does not require a huge GPU or downloading a big dataset
 - This is **only an example problem**.  
 - Selected students may work on this or other ongoing research problems during the SOP.
 - For most students, it takes time to develop data science intuition and research skills. Therefore, in the initial phase, learning these skills through participation in an ongoing project is more important than working on a problem of specific personal interest.
@@ -38,12 +39,12 @@ The task is intentionally quite elaborate, and you may not be able to complete i
 ## 📌 Problem Context
 
 You will work on a **2D–2D registration problem SE(3),** under **out-of-plane motion”** on physics generated images (in this case, ultrasound).
-
-- **Dataset:** https://github-pages.ucl.ac.uk/tus-rec-challenge/data.html  
+  
 - **Task Description:** https://github-pages.ucl.ac.uk/tus-rec-challenge/task.html  
 
-For initial experiments, you may use this **smaller subset** of the dataset:  
+For initial experiments, you may use this **smaller subset** of the entire dataset:  
 - [https://drive.google.com/file/d/1gvAtwQBpc4QwCCO7B2lR9_OOY9JbNsyz/view?usp=drive_link](https://drive.google.com/drive/folders/1GlKcjNG3CaxEbD9sFgqQLLiipRkvnLdZ?usp=drive_link)
+- You dont need to download the entire large dataset. The above subset is sufficient even training a deep learning model.
 
 ---
 
