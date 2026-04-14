@@ -114,8 +114,10 @@ One possible direction to explore:
   - download a 4-bit quantized version on colab GPU
   - add a CNN adapter head, keep DINO weights frozen, train the CNN for the registration task
   - optionally, fine-tune the DINO weights using QLoRA
+  - note that the above training and fintuning can be done on even a handgul of samples (provided above). This is still effective.
   - for more info check the papers listed above
   - this approach is doable on a colab GPU
+
 
 ---
 
